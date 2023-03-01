@@ -5,10 +5,12 @@
 4. [PgAdmin4 Setup](#pgadmin4-setup)
 5. [Run the Backend!](#run-backend)
 
+> Note: These instructions are used under a `Windows OS`.
+
 ## Goal<a name="goal"></a>
 <div align="justify">
 
-The goal here is to setup the development environment for executing the backend. The development first started with the usage of a local Sqlite Database, which was for initial work with the backend. Since PostgreSQL is our foreseen production database, hosting a docker container for a development database with PostgreSQL is the priority since we need something usable soon, we better be working with a database that will resemble the production one.
+The goal here is to setup the development environment for executing the backend. The development first started with the usage of a local Sqlite Database, which was for initial work with the backend. Since PostgreSQL is our foreseen production database, hosting a docker container for a development database with PostgreSQL is the priority and especially since we need something usable soon, we better be working with a database that will resemble the production one.
 
 </div>
 
