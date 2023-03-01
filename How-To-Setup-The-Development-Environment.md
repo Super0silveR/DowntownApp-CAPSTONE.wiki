@@ -4,6 +4,7 @@
 3. [Docker Setup](#docker-setup)
 4. [PgAdmin4 Setup](#pgadmin4-setup)
 5. [Run the Backend!](#run-backend)
+6. [Alternative](#alt)
 
 > Note: These instructions are used under a `Windows OS`.
 
@@ -69,10 +70,27 @@ Finally, for being able to see and interact with the Database while developing a
 ## Run the Backend!<a name="run-backend"></a>
 <div align="justify">
 
-Just execute the API. Open your IDE and from the terminal, under `~/DowntownApp-CAPSTONE/Api/`, and run `dotnet run` **OR** `dotnet watch --no-hot-reload`. We have some integrated seeding procedures, so the database will get created and filled with dummy data. (Displayed in the terminal at this point)
+Just execute the API. Open your IDE and from the terminal, under `~\DowntownApp-CAPSTONE\Api\`, and run `dotnet run` **OR** `dotnet watch --no-hot-reload`. We have some integrated seeding procedures, so the database will get created and filled with dummy data. (Displayed in the terminal at this point)
 
 Once the backend is running successfully, return to PgAdmin4 and refresh the Database. Tables and some data will be available.
 
 Happy hacking.
+
+</div>
+
+## Alternative<a name="alt"></a>
+<div align="justify">
+
+If the setup for Docker and PgAdmin is too much work, remove the comments from `.UseSqlite()` and comment `.UseNpgsql()`. This will execute the backend with a local Sqlite Database, without the need of setting up the docker container.
+
+> This code is located under `~\DowntownApp-CAPSTONE\Api\Extensions\ApplicationServiceExtensions.cs`
+
+![image](https://user-images.githubusercontent.com/95997551/222038441-b6ff472f-28da-45ee-af69-9575e39e57b5.png)
+
+Since the `.NET Entity Framework` works with migrations specific to the database used, it'd be a good idea to 
+
+* Delete the `~\DowntownApp-CAPSTONE\Persistence\Migrations\` directory.
+* Open a terminal under `~\DowntownApp-CAPSTONE\` and execute `dotnet ef migrations add Initial -p .\Persistence\ -s .\Api\`. This will create a database migration (for Sqlite) used by the Api during its next execution.
+* Open a terminal under `~\DowntownApp-CAPSTONE\Api\` and run it.
 
 </div>
