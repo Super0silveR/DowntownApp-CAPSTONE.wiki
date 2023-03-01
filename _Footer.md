@@ -1,0 +1,1 @@
+&copy; Downtown-App. See my [Home](/Home/) page for the overall overview.
