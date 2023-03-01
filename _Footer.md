@@ -1,1 +1,1 @@
-&copy; Downtown-App. See [Home](/home/) [Backend](/backend/)
+&copy; Downtown-App. See [Home](/home/) [Backend](/Backend/)
