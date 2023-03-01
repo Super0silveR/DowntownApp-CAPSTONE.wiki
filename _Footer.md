@@ -1,1 +1,1 @@
-&copy; Downtown-App. See [Home](/home/) [Backend](/Backend/)
+&copy; Downtown-App. See [Home](/Hephaestots/DowntownApp-CAPSTONE/wiki/Home) [Backend](/Backend/)
